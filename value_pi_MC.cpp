@@ -22,11 +22,11 @@ int main() {
             n++;
         }
     }
-    double ActArea = pi*r*r; // the actual area
-    double SimArea = 4*r*r*n/N; // simulated area
-    cout << "Actual Value of PI: " << ActArea << endl;
-    cout << "Estimated Value of PI: " << SimArea << endl;
-    cout << "Error on the Estimation: " << abs(SimArea-ActArea)*100/(ActArea) << " %" << endl; // defines the error on the estimation
+    double ActVal = pi; // the actual area
+    double SimVal = 4*r*r*n/N; // simulated area
+    cout << "Actual Value of PI: " << ActVal << endl;
+    cout << "Estimated Value of PI: " << SimVal << endl;
+    cout << "Error on the Estimation: " << abs(SimVal-ActVal)*100/(ActVal) << " %" << endl; // defines the error on the estimation
 
     return 0;
 }
